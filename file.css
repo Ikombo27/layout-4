@@ -1,0 +1,27 @@
+.grid_4-3 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.grid_4-3 img {
+    width: 100%;
+}
+.smalltext { order: 2; }
+img { order: 1; }
+.bigtext {
+    order: 3;
+    grid-column: 1 / -1;
+}
+@media (min-width: 768px) {
+
+    .grid_4-3 {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .bigtext {
+        grid-column: auto;
+    }
+}
+.smalltext { order: 1; }
+    img { order: 2; }
+    .bigtext { order: 3; }
